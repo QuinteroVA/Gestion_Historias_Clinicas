@@ -99,12 +99,8 @@ export function LoginPage() {
             <Info size={18} className="mt-0.5 shrink-0 text-brand-green-600" />
             <div className="text-sm leading-relaxed text-brand-green-800">
               <p className="font-semibold">Acceso inicial</p>
-              <p>
-                Usuario: <span className="font-medium">admin</span>
-              </p>
-              <p>
-                Contraseña: <span className="font-medium">admin</span>
-              </p>
+              <p> Usuario: <span className="font-medium">admin</span></p>
+              <p> Contraseña: <span className="font-medium">admin</span></p>
             </div>
           </div>
         </form>
